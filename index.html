@@ -3,27 +3,134 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UniFlow support</title>
-<style>:root{color-scheme:light dark;--bg:#F5F6FA;--ink:#1A1D2E;--mut:#5F6580;--link:#4F46E5}@media(prefers-color-scheme:dark){:root{--bg:#101327;--ink:#ECEEF8;--mut:#9AA0BF;--link:#A3A8FF}}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible Next","Atkinson Hyperlegible",system-ui,sans-serif}main{max-width:42rem;margin:0 auto;padding:3rem 1.25rem 5rem}h1{font-size:2.2rem;line-height:1.15;letter-spacing:-.02em;margin:0 0 .5rem}h2{font-size:1.25rem;margin:2.2rem 0 .4rem}a{color:var(--link)}.muted{color:var(--mut)}li{margin:.35rem 0}</style>
+<title>UniFlow, the timetable app for university students</title>
+<meta name="description" content="Timetable, tasks and focus timer for university students. No ads, no account needed. Coming soon to iPhone and Android.">
+<link rel="canonical" href="https://dariusan3.github.io/uniflow-site/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UniFlow, the timetable app for university students">
+<meta property="og:description" content="Timetable, tasks and focus timer for university students. No ads, no account needed. Coming soon to iPhone and Android.">
+<meta property="og:url" content="https://dariusan3.github.io/uniflow-site/">
+<meta property="og:image" content="https://dariusan3.github.io/uniflow-site/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F5F6FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101327" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="preload" href="fonts/atkinson-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<main>
-<h1>UniFlow</h1>
-<p>Weekly timetable, tasks and focus timer for university students.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+<a class="brand" href="./"><img src="logo.svg" alt="" width="36" height="36">UniFlow</a>
+<nav aria-label="Main"><a href="#help">Help</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<main id="main">
+<section class="wrap hero">
+<div class="ask">
+<h1>What have I got next?</h1>
+<p class="answer">Statistics at 15:00, room C201.</p>
+<p class="lead">UniFlow is a timetable, task list and focus timer for university students. Open it between classes and the answer is already there.</p>
+<div class="act">
+<a class="key" href="mailto:dariusosadici@gmail.com?subject=I%20want%20to%20test%20UniFlow&amp;body=My%20phone%20(iPhone%20or%20Android)%3A%20">Ask to test it early</a>
+<p>Coming soon to iPhone and Android</p>
+</div>
+</div>
+<div class="sheet">
+<p class="day">Wednesday</p>
+<p class="note sample">A sample timetable.</p>
+<div class="strip" role="group" aria-label="Day of the week" hidden><button type="button">M</button><button type="button">T</button><button type="button">W</button><button type="button">T</button><button type="button">F</button><button type="button">S</button><button type="button">S</button></div>
+<ul class="rail">
+<li class="slot" style="--i:0"><time>09:00<span>10:30</span></time><div class="class" style="--c:var(--programming);--min:90"><span class="edge"></span><b>Programming</b><p>1 h 30 min, room B12</p></div></li>
+<li class="gap" style="--min:90"><span>Free for 1 h 30 min</span></li>
+<li class="slot" style="--i:1"><time>12:00<span>13:30</span></time><div class="class" style="--c:var(--algebra);--min:90"><span class="edge"></span><b>Linear Algebra</b><p>1 h 30 min, room A4</p></div></li>
+<li class="gap" style="--min:90"><span>Free for 1 h 30 min</span></li>
+<li class="slot" style="--i:2"><time>15:00<span>17:00</span></time><div class="class" style="--c:var(--statistics);--min:120"><span class="edge"></span><b>Statistics</b><p>2 h, room C201</p></div></li>
+</ul>
+</div>
+</section>
+
+<div class="wrap">
+<section class="moment">
+<time>09:00</time>
+<div class="say">
+<h2>Hear about it the day before it’s due</h2>
+<p>Add homework and exams with a subject, a date and a priority. UniFlow reminds you at 09:00 the day before, while there’s still time to do something about it.</p>
+</div>
+<div class="demo"><div class="sheet">
+<h3>This week</h3>
+<ul class="tasks">
+<li><label style="--c:var(--algebra)"><input type="checkbox"><span><b>Problem set 6</b><small>Linear Algebra, due tomorrow, high priority</small></span></label></li>
+<li><label style="--c:var(--programming)"><input type="checkbox"><span><b>Lab report</b><small>Programming, due Friday</small></span></label></li>
+<li><label style="--c:var(--statistics)"><input type="checkbox"><span><b>Read chapter 4</b><small>Statistics, due Sunday</small></span></label></li>
+</ul>
+<p class="tally" role="status">3 open in total</p>
+</div></div>
+</section>
+
+<section class="moment">
+<time>16:30</time>
+<div class="say">
+<h2>Put a free hour to use</h2>
+<p>Choose 15, 25 or 50 minutes and start. A notification tells you when time is up, and every day you focus adds to your streak.</p>
+<p>The timer here works too, if you have something to finish.</p>
+</div>
+<div class="demo"><div class="sheet timer" hidden>
+<p class="note state" role="status">Ready when you are</p>
+<p class="clock" role="timer">25:00</p>
+<div class="ticks" aria-hidden="true"></div>
+<fieldset class="spans" aria-label="Session length">
+<label><input type="radio" name="span" value="15" autocomplete="off"><span>15 min</span></label>
+<label><input type="radio" name="span" value="25" autocomplete="off" checked><span>25 min</span></label>
+<label><input type="radio" name="span" value="50" autocomplete="off"><span>50 min</span></label>
+</fieldset>
+<button class="key" id="go" type="button">Start 25 minutes</button>
+</div></div>
+</section>
+
+<section class="moment">
+<time>Sunday</time>
+<div class="say">
+<h2>See where your week went</h2>
+<p>Focus time adds up by day and by subject. It’s an easy way to spot the course you’ve been avoiding.</p>
+</div>
+<div class="demo"><div class="sheet">
+<p class="total">6 h 10 min</p>
+<p class="note">Focused in a sample week, by subject</p>
+<dl class="bars">
+<div style="--c:var(--programming);--w:100%"><dt>Programming</dt><dd>2 h 55 min</dd><i></i></div>
+<div style="--c:var(--algebra);--w:68.6%"><dt>Linear Algebra</dt><dd>2 h</dd><i></i></div>
+<div style="--c:var(--statistics);--w:42.9%"><dt>Statistics</dt><dd>1 h 15 min</dd><i></i></div>
+</dl>
+</div></div>
+</section>
+</div>
+
+<section class="stay"><div class="wrap">
+<h2>Your timetable stays on your phone</h2>
+<p>Classes, tasks and focus sessions are saved on your phone and never sent to us. No ads, no tracking, and you don’t need an account. Export or delete everything from Settings.</p>
+<p><a href="privacy.html">Read the privacy policy</a></p>
+</div></section>
+
+<section class="wrap help" id="help">
 <h2>Help</h2>
 <p>Questions, problems or ideas? Write to <a href="mailto:dariusosadici@gmail.com?subject=UniFlow%20support">dariusosadici@gmail.com</a>. Please include your phone model and the app version shown at the bottom of Settings.</p>
-<h2>Common questions</h2>
-<ul>
-<li><strong>Do I need an account?</strong> No. Choose "Continue without an account".</li>
-<li><strong>How do I edit or delete a class or task?</strong> Tap it.</li>
-<li><strong>When do reminders arrive?</strong> Around 09:00 on the day before a task is due. Notifications must be allowed for UniFlow.</li>
-<li><strong>I have a new phone. Where is my timetable?</strong> UniFlow keeps study data on the phone and does not sync it. It only moves if you restore a device backup that includes it.</li>
-</ul>
-<h2>Privacy</h2>
-<ul>
-<li><a href="privacy.html">Privacy policy</a></li>
-<li><a href="delete-account.html">Delete your account</a></li>
-</ul>
+<dl>
+<div><dt>Do I need an account?</dt><dd>No. Choose “Continue without an account”.</dd></div>
+<div><dt>How do I edit or delete a class or task?</dt><dd>Tap it.</dd></div>
+<div><dt>When do reminders arrive?</dt><dd>Around 09:00 on the day before a task is due. Notifications must be allowed for UniFlow.</dd></div>
+<div><dt>Which languages does it speak?</dt><dd>English, German, Spanish, French and Italian. You can change it in Settings.</dd></div>
+<div><dt>I have a new phone. Where is my timetable?</dt><dd>UniFlow keeps study data on the phone and does not sync it. It only moves if you restore a device backup that includes it.</dd></div>
+<div><dt>How do I delete my account?</dt><dd>In Settings, or by email. <a href="delete-account.html">See the steps</a>.</dd></div>
+</dl>
+</section>
 </main>
+<footer class="foot"><div class="wrap">
+<p>Made by Osadici Darius</p>
+<a href="mailto:dariusosadici@gmail.com?subject=UniFlow%20support">Email support</a>
+<a href="privacy.html">Privacy policy</a>
+<a href="delete-account.html">Delete your account</a>
+</div></footer>
+<script src="site.js"></script>
 </body>
 </html>
